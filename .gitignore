@@ -1,0 +1,46 @@
+# Ignore patterns for wechat-article-video-skill
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Node.js
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+.npm/
+
+# Remotion cache
+.remotion/
+output/
+public/narration.wav
+public/narration.mp3
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Articles (generated content, optional to commit)
+articles/
+scripts/narration_script.txt
+scripts/timeline.json
+
+# Environment
+.env
